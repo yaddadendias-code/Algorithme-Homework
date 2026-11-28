@@ -1,13 +1,12 @@
 # Sorting Algorithms
 
-**University:** Université Badji Mokhtar – Annaba  
-**Department:** Computer Science Department  
-**Module:** Algorithms and Data Structures  
+**University:** Université Badji Mokhtar – Annaba   
+**Module:** Algorithms and Data Structures 3 
 **Instructor:** Dr. Sabri Ghazi  
-**Student:** [Write your full name]  
-**Group:** [Write your group]  
+**Student:** Yaddaden Dias  
+**Group:** 1  
 **Academic year:** 2026/2027  
-**Programming language:** C (C11)
+**Programming language:** C 
 
 ## 1. Project objective
 
